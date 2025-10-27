@@ -1,0 +1,10 @@
+ .header{
+       color: blue;
+       background-color: lightgray;
+         text-align: center;
+         font-size:1.5 rem;  
+        
+        }
+        .bordered{
+            border: 2px solid black;
+        }
